@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-03",
+    "date_display": "03/12/2026",
+    "edition_id": 2454,
+    "pdf_url": "https://doweb.novaiguacu.rj.gov.br/uploads/pmni_de_03-12-2026_-_quinta-feira_02054250.pdf",
+    "json_path": "2026-12-03_2454.json",
+    "convocados_count": 0,
+    "has_convocacoes": false,
+    "prefeitura_id": "nova-iguacu",
+    "prefeitura_nome": "Nova Iguaçu",
+    "prefeitura_estado": "RJ"
+  },
+  {
     "date": "2026-12-02",
     "date_display": "02/12/2026",
     "edition_id": 2452,
