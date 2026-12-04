@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-04",
+  "date_display": "04/12/2026",
+  "prefeitura_id": "nova-iguacu",
+  "prefeitura_nome": "Nova Iguaçu",
+  "prefeitura_estado": "RJ",
+  "edition_id": 2455,
+  "pdf_url": "https://doweb.novaiguacu.rj.gov.br/uploads/pmni_de_04-12-2026_-_sexta-feira_03062322.pdf",
+  "json_path": "2026-12-04_2455.json",
+  "convocados_count": 0,
+  "has_convocacoes": false,
+  "convocados": [],
+  "sections_found": [
+    "Art. 2º. Esta portaria entrará em vigor na data de sua publicação. CRONOGRAMA DE CONVOCAÇÃO",
+    "QUINTA CONVOCAÇÃO DOS CLASSIFICADOS"
+  ]
+}
