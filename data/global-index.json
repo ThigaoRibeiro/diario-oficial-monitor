@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-07",
+    "date_display": "07/12/2026",
+    "edition_id": 2456,
+    "pdf_url": "https://doweb.novaiguacu.rj.gov.br/uploads/pmni_de_07-12-2026_-_segunda-feira_04052917.pdf",
+    "json_path": "2026-12-07_2456.json",
+    "convocados_count": 1,
+    "has_convocacoes": true,
+    "prefeitura_id": "nova-iguacu",
+    "prefeitura_nome": "Nova Iguaçu",
+    "prefeitura_estado": "RJ"
+  },
+  {
     "date": "2026-12-04",
     "date_display": "04/12/2026",
     "edition_id": 2455,

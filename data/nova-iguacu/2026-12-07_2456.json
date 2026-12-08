@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-07",
+  "date_display": "07/12/2026",
+  "prefeitura_id": "nova-iguacu",
+  "prefeitura_nome": "Nova Iguaçu",
+  "prefeitura_estado": "RJ",
+  "edition_id": 2456,
+  "pdf_url": "https://doweb.novaiguacu.rj.gov.br/uploads/pmni_de_07-12-2026_-_segunda-feira_04052917.pdf",
+  "json_path": "2026-12-07_2456.json",
+  "convocados_count": 1,
+  "has_convocacoes": true,
+  "convocados": [
+    {
+      "nome": "DAS DISPOSIÇÕES FINAIS",
+      "cargo": "Não especificado",
+      "classificacao": 6,
+      "edital": "EDITAL Nº 002/2026",
+      "prazo": null,
+      "local": "Municipal de Educação – SEMED, conforme estabelece a Lei • Cópia da ata de escol",
+      "observacao": null
+    }
+  ],
+  "sections_found": [
+    "EDITAL SEMED DE CONVOCAÇÃO Nº 004 DE 04 DE DEZEMBRO DE 3.1. Para participar do processo eleitoral, os representantes de"
+  ]
+}
