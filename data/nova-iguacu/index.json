@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-14",
+    "date_display": "14/12/2026",
+    "edition_id": 2463,
+    "pdf_url": "https://doweb.novaiguacu.rj.gov.br/uploads/pmni_de_14-12-2026_-_segunda-feira_11071154.pdf",
+    "json_path": "2026-12-14_2463.json",
+    "convocados_count": 2,
+    "has_convocacoes": true
+  },
+  {
     "date": "2026-12-11",
     "date_display": "11/12/2026",
     "edition_id": 2462,
