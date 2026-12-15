@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-14",
+  "date_display": "14/12/2026",
+  "prefeitura_id": "nova-iguacu",
+  "prefeitura_nome": "Nova Iguaçu",
+  "prefeitura_estado": "RJ",
+  "edition_id": 2463,
+  "pdf_url": "https://doweb.novaiguacu.rj.gov.br/uploads/pmni_de_14-12-2026_-_segunda-feira_11071154.pdf",
+  "json_path": "2026-12-14_2463.json",
+  "convocados_count": 2,
+  "has_convocacoes": true,
+  "convocados": [
+    {
+      "nome": "REPRESENTANTE DO GRUPO",
+      "cargo": "Não especificado",
+      "classificacao": 1,
+      "edital": null,
+      "prazo": null,
+      "local": "Municipal de Administra-",
+      "observacao": null
+    },
+    {
+      "nome": "MEMBRO DO GRUPO",
+      "cargo": "Não especificado",
+      "classificacao": 2,
+      "edital": null,
+      "prazo": null,
+      "local": "Municipal de Administra-",
+      "observacao": null
+    }
+  ],
+  "sections_found": [
+    "CONVOCAÇÃO",
+    "de 05 (cinco) dias, a contar da publicação desta convocação, na Superin-"
+  ]
+}
