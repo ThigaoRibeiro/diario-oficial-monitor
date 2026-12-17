@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-17",
+  "date_display": "17/12/2026",
+  "prefeitura_id": "nova-iguacu",
+  "prefeitura_nome": "Nova Iguaçu",
+  "prefeitura_estado": "RJ",
+  "edition_id": 2469,
+  "pdf_url": "https://doweb.novaiguacu.rj.gov.br/uploads/pmni_de_17-12-2026_-_quinta-feira_16050958.pdf",
+  "json_path": "2026-12-17_2469.json",
+  "convocados_count": 0,
+  "has_convocacoes": false,
+  "convocados": [],
+  "sections_found": [
+    "CONVOCAÇÃO"
+  ]
+}
