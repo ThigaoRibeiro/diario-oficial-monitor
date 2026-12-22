@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-22",
+  "date_display": "22/12/2026",
+  "prefeitura_id": "nova-iguacu",
+  "prefeitura_nome": "Nova Iguaçu",
+  "prefeitura_estado": "RJ",
+  "edition_id": 2473,
+  "pdf_url": "https://doweb.novaiguacu.rj.gov.br/uploads/pmni_de_22-12-2026_-_terca-feira_21065416.pdf",
+  "json_path": "2026-12-22_2473.json",
+  "convocados_count": 0,
+  "has_convocacoes": false,
+  "convocados": [],
+  "sections_found": [
+    "EDITAL DE CONVOCAÇÃO"
+  ]
+}
