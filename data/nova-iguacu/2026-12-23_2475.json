@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-23",
+  "date_display": "23/12/2026",
+  "prefeitura_id": "nova-iguacu",
+  "prefeitura_nome": "Nova Iguaçu",
+  "prefeitura_estado": "RJ",
+  "edition_id": 2475,
+  "pdf_url": "https://doweb.novaiguacu.rj.gov.br/uploads/pmni_de_23-12-2026_-_quarta-feira_22045537.pdf",
+  "json_path": "2026-12-23_2475.json",
+  "convocados_count": 0,
+  "has_convocacoes": false,
+  "convocados": [],
+  "sections_found": [
+    "CONVOCAÇÃO",
+    "de 10 (dez) dias, a contar da publicação desta convocação, na Superinten-"
+  ]
+}
