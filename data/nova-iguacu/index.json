@@ -2,6 +2,15 @@
   {
     "date": "2026-12-22",
     "date_display": "22/12/2026",
+    "edition_id": 2474,
+    "pdf_url": "https://doweb.novaiguacu.rj.gov.br/uploads/pmni_de_22-12-2026_-_terca-feira_-_ii_ediCAo_22045344.pdf",
+    "json_path": "2026-12-22_2474.json",
+    "convocados_count": 0,
+    "has_convocacoes": false
+  },
+  {
+    "date": "2026-12-22",
+    "date_display": "22/12/2026",
     "edition_id": 2473,
     "pdf_url": "https://doweb.novaiguacu.rj.gov.br/uploads/pmni_de_22-12-2026_-_terca-feira_21065416.pdf",
     "json_path": "2026-12-22_2473.json",
