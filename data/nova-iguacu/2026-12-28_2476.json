@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-28",
+  "date_display": "28/12/2026",
+  "prefeitura_id": "nova-iguacu",
+  "prefeitura_nome": "Nova Iguaçu",
+  "prefeitura_estado": "RJ",
+  "edition_id": 2476,
+  "pdf_url": "https://doweb.novaiguacu.rj.gov.br/uploads/pmni_de_28-12-2026_-_segunda-feira_24092012.pdf",
+  "json_path": "2026-12-28_2476.json",
+  "convocados_count": 6,
+  "has_convocacoes": true,
+  "convocados": [
+    {
+      "nome": "NORMAS E REFERÊNCIAS TÉCNICAS",
+      "cargo": "Não especificado",
+      "classificacao": 3,
+      "edital": null,
+      "prazo": null,
+      "local": null,
+      "observacao": null
+    },
+    {
+      "nome": "COMO AS AUDITORIAS SERÃO CONDUZIDAS",
+      "cargo": "Não especificado",
+      "classificacao": 4,
+      "edital": null,
+      "prazo": null,
+      "local": null,
+      "observacao": null
+    },
+    {
+      "nome": "EQUIPE DE AUDITORIA",
+      "cargo": "Não especificado",
+      "classificacao": 7,
+      "edital": null,
+      "prazo": null,
+      "local": "Municipal de Administração, 5. ABRANGÊNCIA DAS AUDITORIAS E ACESSO ÀS INFORMAÇÕE",
+      "observacao": null
+    },
+    {
+      "nome": "CRONOGRAMA DE ATIVIDADES",
+      "cargo": "Não especificado",
+      "classificacao": 8,
+      "edital": null,
+      "prazo": null,
+      "local": "Municipal de Administração, 5. ABRANGÊNCIA DAS AUDITORIAS E ACESSO ÀS INFORMAÇÕE",
+      "observacao": null
+    },
+    {
+      "nome": "X X X X X",
+      "cargo": "Não especificado",
+      "classificacao": 9,
+      "edital": null,
+      "prazo": null,
+      "local": "Municipal de Administração, 5. ABRANGÊNCIA DAS AUDITORIAS E ACESSO ÀS INFORMAÇÕE",
+      "observacao": null
+    },
+    {
+      "nome": "X X X X X X",
+      "cargo": "Não especificado",
+      "classificacao": 10,
+      "edital": null,
+      "prazo": null,
+      "local": "Municipal de Administração, 5. ABRANGÊNCIA DAS AUDITORIAS E ACESSO ÀS INFORMAÇÕE",
+      "observacao": null
+    }
+  ],
+  "sections_found": [
+    "CONVOCAÇÃO",
+    "de 10 (dez) dias, a contar da publicação desta convocação, na Superinten-"
+  ]
+}
